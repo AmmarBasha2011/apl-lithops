@@ -1,20 +1,20 @@
 {
-  "name": "lithops",
-  "package": "lithops",
-  "version": "1.0.0",
-  "title": "مكتبة lithops — مكتبة lithops للغة APL للغة APL",
-  "description": "مكتبة lithops للغة APL. كلمات عربية للغة APL تلف حزمة lithops.",
-  "entry": "lithops_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lithops"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lithops"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lithops"
+ "name": "lithops",
+ "package": "lithops",
+ "version": "1.0.0",
+ "title": "مكتبة lithops للغة APL",
+ "description": "مكتبة lithops للغة APL. كلمات عربية للغة APL تلف حزمة lithops.",
+ "entry": "lithops_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lithops"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lithops"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lithops"
 }
