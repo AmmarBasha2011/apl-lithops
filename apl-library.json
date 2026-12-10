@@ -3,7 +3,7 @@
  "package": "lithops",
  "version": "1.0.0",
  "title": "مكتبة lithops للغة APL",
- "description": "مكتبة lithops للغة APL. كلمات عربية للغة APL تلف حزمة lithops.",
+ "description": "تشغيل شيفرة بايثون على السحابة بلا خوادم بأسماء عربية: الإعداد الافتراضي والتخزين.",
  "entry": "lithops_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
